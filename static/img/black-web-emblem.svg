@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+<title id="title">Black Web symbiote spider emblem</title><desc id="desc">An original shadow black spider mask with sharp ivory eyes, fangs and eight long webbed legs.</desc>
+<defs><radialGradient id="shell"><stop stop-color="#252a30"/><stop offset=".78" stop-color="#090b0e"/><stop offset="1" stop-color="#020304"/></radialGradient><filter id="glow"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g fill="none" stroke="#d8ff64" stroke-linecap="round" stroke-linejoin="round" opacity=".8">
+<path d="M146 122C112 68 76 39 24 24l28 49L9 62l45 70 51 33M174 122c34-54 70-83 122-98l-28 49 43-11-45 70-51 33M132 165 82 137 25 140l38 25-43 21 79 19M188 165l50-28 57 3-38 25 43 21-79 19M135 196l-51 26-48 49 54-15-18 48 78-75M185 196l51 26 48 49-54-15 18 48-78-75" stroke-width="5"/>
+<path d="M28 103c34-13 67-12 100 1M292 103c-34-13-67-12-100 1M39 207c36-4 68 5 96 26M281 207c-36-4-68 5-96 26" stroke-width="1.5" opacity=".65"/>
+</g>
+<path d="M160 72c-15 25-38 38-65 51 8 46 20 77 65 112 45-35 57-66 65-112-27-13-50-26-65-51Z" fill="url(#shell)" stroke="#555e66" stroke-width="2"/>
+<path d="M151 127 104 111c7 25 22 39 44 42ZM169 127l47-16c-7 25-22 39-44 42Z" fill="#f2f5f6" stroke="#d8ff64" stroke-width="2" filter="url(#glow)"/>
+<path d="M150 179 160 211l10-32M152 177l-15 8 14 6M168 177l15 8-14 6" fill="#dce2e4" stroke="#9fa8ad" stroke-width="2"/>
+<path d="M160 58v-25m-22 35-20-25m44 25 20-25" stroke="#d8ff64" stroke-width="3" opacity=".72"/>
+</svg>
