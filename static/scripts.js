@@ -292,8 +292,8 @@ const DOCS = [
   },
   {
     t: "hello hi assistant what you",
-    c: "portfolio AI assistant RAG",
-    a: "Hi! I'm Rashni's portfolio assistant — a RAG system built right into this portfolio. Ask me about her skills, projects, certs, education, or how to get in touch. ✨",
+    c: "portfolio assistant BM25 offline retrieval",
+    a: "Welcome to my developer world. Curious about my projects, skills or journey? Ask me anything. I use offline BM25 retrieval to find relevant answers from this portfolio. ✨",
   },
 ];
 
@@ -335,7 +335,13 @@ const apSend = document.getElementById("apSend");
 function addMsg(r, t) {
   const d = document.createElement("div");
   d.className = "tm " + r;
-  d.innerHTML = `<div class="tm-av ${r}">${r === "ai" ? "AI" : "YOU"}</div><div class="tm-b">${t}</div>`;
+  const avatar = document.createElement("div");
+  avatar.className = `tm-av ${r}`;
+  avatar.textContent = r === "ai" ? "AI" : "YOU";
+  const bubble = document.createElement("div");
+  bubble.className = "tm-b";
+  bubble.textContent = t;
+  d.append(avatar, bubble);
   apMsgs.appendChild(d);
   apMsgs.scrollTop = apMsgs.scrollHeight;
 }
