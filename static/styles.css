@@ -13,8 +13,8 @@
   --grid-line: rgba(26, 26, 26, 0.06);
   --moss: #839958;
   --moss-light: #d8e8c8;
-  --rosy: #d3968c;
-  --rosy-light: #f0ddd9;
+  --rosy: #839958;
+  --rosy-light: #d8e8c8;
   --yellow: #f5e642;
   --blue-tag: #2b5ba8;
   --tape: rgba(200, 220, 255, 0.55);
@@ -3714,4 +3714,51 @@ footer {
     width: 100vw;
     border-left: none;
   }
+}
+
+/* Rashni — Developer Edition editorial finish */
+.hero-portrait {
+  position: absolute;
+  z-index: 2;
+  right: clamp(28px, 6vw, 96px);
+  bottom: 112px;
+  width: clamp(190px, 24vw, 340px);
+  padding: 9px 9px 33px;
+  background: var(--paper3);
+  border: 1px solid var(--ink);
+  box-shadow: 9px 10px 0 var(--forest);
+  transform: rotate(2deg);
+}
+.hero-portrait img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 30%;
+  filter: saturate(.82) contrast(1.02);
+}
+.hero-portrait figcaption {
+  position: absolute;
+  left: 10px;
+  bottom: 9px;
+  color: var(--forest);
+  font: 600 .58rem/1 "JetBrains Mono", monospace;
+  letter-spacing: .08em;
+}
+#contact {
+  background-color: var(--forest);
+  color: var(--paper3);
+}
+#contact .contact-big,
+#contact .contact-sub,
+#contact .fc { color: var(--paper3); }
+#contact .contact-label { color: #d8e8c8; }
+#contact footer { border-color: rgba(245,242,232,.22); }
+@media (max-width: 768px) {
+  .hero-portrait { display: none; }
+  .hero-big { padding-right: 20px; }
+}
+@media (hover: none), (pointer: coarse) {
+  html { cursor: auto; }
+  #cur, #cur-ring { display: none; }
 }
