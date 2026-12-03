@@ -1911,8 +1911,7 @@ nav.scrolled {
 .id-card__photo {
   display: block;
   width: 100%;
-  /* 4:5 aspect ratio — never fixed height, always proportional */
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1231 / 1277;
   overflow: hidden;
   border-bottom: 1.5px solid rgba(26, 26, 26, 0.15);
   background: #e8e5de;
@@ -1922,10 +1921,9 @@ nav.scrolled {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center 8%; /* keep face/eyes in frame — shift up 8% */
+  object-fit: contain;
+  object-position: center;
   transition: transform 400ms var(--ease-out-expo);
-  filter: contrast(1.02) brightness(1.01);
 }
 .id-card:hover .id-card__portrait {
   transform: scale(1.025);
